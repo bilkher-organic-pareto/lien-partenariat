@@ -190,6 +190,13 @@ nav .links a.btn.wa{color:#06281a}
 .mail summary{font-weight:600;cursor:pointer}
 .mail .body{margin-top:14px;color:var(--mute);font-size:15px;white-space:pre-line}
 .mail .body b{color:var(--ink)}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.path{border:1px solid #ffffff1f;border-radius:22px;padding:28px;background:#ffffff08}
+.path small{color:var(--or);font-weight:600;font-size:14px}
+.path h3{font-size:24px;margin:8px 0 14px}
+.path ol{margin:0;padding-left:20px;color:#b9c6d8;font-size:15px;display:grid;gap:8px}
+.path .mail{margin-top:20px}
+@media(max-width:860px){.paths{grid-template-columns:minmax(0,1fr)}}
 .kitnote{margin-top:22px;font-size:15px;color:#b9c6d8;max-width:46em}
 .dark .bcard{color:var(--ink)}
 .dark .mail{color:var(--ink)}
@@ -292,33 +299,37 @@ nav .links a.btn.wa{color:#06281a}
 <section class="band dark" id="kit">
   <div class="wrap">
     <p class="kicker">Votre kit partenaire</p>
-    <h2>Tout est prêt. Vous n'avez qu'à envoyer.</h2>
-    <p class="sub">Avant chaque action, vous recevez un kit à votre nom. Vous gardez votre ton, nous faisons le travail.</p>
-    <div class="bgrid">
-      <div class="bcard"><h3>Un lien suivi à votre nom</h3><p>Chaque inscrit et chaque contact passe par votre lien : il vous est rattaché automatiquement.</p></div>
-      <div class="bcard"><h3>3 emails prêts à envoyer</h3><p>L'invitation une semaine avant, le rappel la veille, le replay le lendemain. À ajuster à votre ton.</p></div>
-      <div class="bcard"><h3>Le message WhatsApp et LinkedIn</h3><p>Un texte court et un visuel pour vos groupes et votre réseau.</p></div>
-      <div class="bcard"><h3>Le webinaire clé en main</h3><p>45 minutes, préparé et animé par Bilkher, sans pitch agressif. Un client vient témoigner en direct.</p></div>
-      <div class="bcard"><h3>Un cadeau pour vos contacts</h3><p>Le pré-audit de leur visibilité sur Google et dans les IA, offert en votre nom.</p></div>
-      <div class="bcard"><h3>Le suivi chaque mois</h3><p>Qui s'est inscrit, qui a pris rendez-vous, qui a signé, et ce qui vous revient.</p></div>
-    </div>
-    <details class="mail"><summary>Voir un exemple d'email d'invitation</summary><div class="body"><b>Objet : Vos futurs clients vous trouvent-ils sur ChatGPT ?</b>
+    <h2>Vous présentez. Nous gérons tout le reste.</h2>
+    <p class="sub">Deux façons de faire, et pour chacune, tout est prêt à votre nom.</p>
+    <div class="paths">
+      <div class="path"><small>Mise en relation</small><h3>Un groupe WhatsApp à trois</h3>
+        <ol><li>Vous créez un groupe WhatsApp avec le dirigeant et Bilkher.</li><li>Vous postez le message d'introduction ci-dessous, prêt à envoyer.</li><li>Nous reprenons la main : échange, pré-audit, proposition et suivi.</li></ol>
+        <details class="mail"><summary>Voir le message d'introduction</summary><div class="body">Bonjour {prénom},
+
+Je te présente Bilkher Diakhaté, fondateur d'Organic Pareto™, une agence SEO et GEO. Son équipe fait en sorte que les entreprises soient trouvées sur Google et dans les IA comme ChatGPT.
+
+Ce qui les différencie : ils ne te parlent pas de trafic, mais de chiffre d'affaires. Ils ont accompagné plus de 280 entreprises en 13 ans.
+
+Je pense qu'il peut t'aider. Je vous laisse échanger !</div></details>
+      </div>
+      <div class="path"><small>Webinaire ou soirée privée</small><h3>Un événement clé en main</h3>
+        <ol><li>Vous choisissez une date. Nous créons la page d'inscription à votre nom, avec votre lien suivi.</li><li>Vous envoyez nos 3 emails à votre base : l'annonce, les enjeux, le dernier appel.</li><li>Bilkher anime la soirée en direct. Nous envoyons le replay et faisons tout le suivi : audits offerts, rendez-vous, relances.</li></ol>
+        <details class="mail"><summary>Voir un exemple d'email d'annonce</summary><div class="body"><b>Objet : ChatGPT est en train de redistribuer les cartes</b>
 
 Bonjour {prénom},
 
-Quand vos futurs clients demandent à Google ou à ChatGPT « qui est le meilleur près de chez moi ? », c'est souvent un concurrent qui sort.
+Vos futurs clients ne se contentent plus de chercher sur Google. Ils posent leurs questions à ChatGPT et aux moteurs IA, et ce sont ces outils qui recommandent (ou non) votre entreprise.
 
-J'ai invité Bilkher Diakhaté, fondateur d'Organic Pareto™, à nous montrer en direct comment changer ça. Son équipe a accompagné plus de 280 entreprises en 13 ans.
+Plutôt que de vous en parler moi-même, j'ai invité Bilkher Diakhaté, fondateur d'Organic Pareto™ : plus de 280 entreprises accompagnées en 13 ans, auteur du best-seller « Prospère et libre grâce au SEO ».
 
-Le {date} à {heure} : 45 minutes, en ligne et gratuit. Chaque participant repart avec le pré-audit de sa visibilité sur Google et dans les IA, offert.
+Nous organisons ensemble une soirée privée le {date} à {heure}. En ligne et gratuite. Chaque participant peut repartir avec un audit offert de sa visibilité.
 
-<b>→ Réserver ma place</b> (votre lien suivi)
+<b>→ Je réserve ma place</b> (votre lien suivi)
 
-À bientôt,
-{votre prénom}
-
-P.S. Organic Pareto™ n'accompagne qu'une entreprise par métier et par ville. Les premiers inscrits sont servis en premier.</div></details>
-    <p class="kitnote">Ce format, nous l'avons vécu des deux côtés en 2026 avec un éditeur de logiciel IA et sa base de 20 000 entrepreneurs : un lien suivi, 3 emails prêts à envoyer, une démo en direct et le replay ajouté à sa bibliothèque.</p>
+{votre prénom}</div></details>
+      </div>
+    </div>
+    <p class="kitnote">Ce kit, nous l'avons déjà déroulé en 2026 avec un éditeur de logiciel IA pour sa base de 20 000 entrepreneurs : page d'inscription, 3 emails rédigés pour sa liste, soirée en direct, replay et audits offerts aux participants.</p>
   </div>
 </section>
 
